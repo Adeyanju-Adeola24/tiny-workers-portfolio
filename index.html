@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adeyanju Adeola — Full-stack developer & product builder</title>
+<meta name="description" content="Portfolio of Adeyanju Adeola — full-stack developer building commerce platforms, real-time apps and AI tooling for Africa's youth economy.">
+<meta name="theme-color" content="#08090c">
+<meta property="og:title" content="Adeyanju Adeola — Full-stack developer & product builder">
+<meta property="og:description" content="Commerce platforms, real-time apps and AI tooling for Africa's youth economy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="pre-build">
+
+<!-- ===== construction layers ===== -->
+<canvas id="fx" aria-hidden="true"></canvas>
+<div id="grid" aria-hidden="true"></div>
+<div id="tape" aria-hidden="true"><span>SITE IN PROGRESS — A CREW OF TINY WORKERS IS BUILDING THIS PAGE</span></div>
+<div id="floor" aria-hidden="true"><i></i></div>
+<div id="paintBand" aria-hidden="true"></div>
+
+<!-- ===== HUD ===== -->
+<div id="hud">
+  <div id="progress"><i></i></div>
+  <div id="hudBtns">
+    <button id="skipBtn" class="hud-btn" type="button" title="Skip the build">SKIP ⏭</button>
+    <button id="muteBtn" class="hud-btn" type="button" title="Toggle sound">🔊</button>
+  </div>
+  <div id="workersTag">WORKERS ON SITE <b>0</b>/100</div>
+</div>
+
+<!-- ===== start overlay ===== -->
+<div id="startOverlay">
+  <div class="sign">
+    <div class="sign-top"><span>SITE NOTICE</span><span>No. 001</span></div>
+    <h1>THE SITE IS<br>BUILT BY HAND</h1>
+    <p>A tiny construction crew will crane the headline into place, carry in every project, paint the colours, weld the buttons and clock out. About 30 seconds.</p>
+    <button id="startBtn" type="button">▶ &nbsp;START BUILD</button>
+    <small>or press <kbd>Enter</kbd></small>
+  </div>
+  <canvas id="preview" width="220" height="150" aria-hidden="true"></canvas>
+</div>
+
+<!-- ===== the site ===== -->
+<div id="site">
+
+  <header class="nav" id="nav">
+    <a class="logo" href="#top" data-paint><span>AA</span>.</a>
+    <nav>
+      <a href="#projects" class="screw">Work</a>
+      <a href="#stack" class="screw">Stack</a>
+      <a href="#about" class="screw">About</a>
+      <a href="https://github.com/Adeyanju-Adeola24" target="_blank" rel="noopener" class="screw btn btn-sm btn-ghost">GitHub</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="hero-main">
+        <p class="eyebrow reveal" id="eyebrow">FULL-STACK DEVELOPER · BUILDS IN PUBLIC</p>
+        <div class="h1wrap">
+          <h1 id="heroTitle" class="title-slot"><span class="l1">ADEYANJU</span> <span class="l2">ADEOLA</span></h1>
+        </div>
+        <div class="hero-row">
+          <p class="about reveal" id="aboutLine">I design and ship full-stack products — commerce platforms, dashboards, real-time apps and AI tooling — with a focus on making technology genuinely useful for young Africans and small businesses.</p>
+          <div class="hero-ctas">
+            <a href="#projects" class="btn btn-primary weld" id="btnWork">SEE THE WORK</a>
+            <a href="https://github.com/Adeyanju-Adeola24" target="_blank" rel="noopener" class="btn btn-ghost weld" id="btnGit">GITHUB PROFILE</a>
+          </div>
+        </div>
+        <ul class="stats reveal" id="stats">
+          <li><b>32</b><span>public repos</span></li>
+          <li><b>92</b><span>commits</span></li>
+          <li><b>8</b><span>shipped products</span></li>
+          <li><b>2024</b><span>building since</span></li>
+        </ul>
+      </div>
+
+      <aside class="pass reveal" id="passCard" aria-label="Site pass">
+        <div class="pass-top"><span>SITE PASS</span><span>No. 024</span></div>
+        <div class="pass-id">
+          <div class="avatar" aria-hidden="true"><span>AA</span></div>
+          <div>
+            <p class="pass-name">Adeyanju Adeola</p>
+            <p class="pass-role">Full-stack developer & product builder</p>
+            <a class="pass-handle" href="https://github.com/Adeyanju-Adeola24" target="_blank" rel="noopener">@Adeyanju-Adeola24</a>
+          </div>
+        </div>
+        <div class="pass-foot"><span>Access: all areas</span><i class="barcode" aria-hidden="true"></i></div>
+      </aside>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="projects" id="projects">
+      <div class="section-head reveal">
+        <p class="eyebrow">WHAT'S ON SITE</p>
+        <h2>Things I built</h2>
+      </div>
+      <div class="grid" id="projectGrid">
+
+        <article class="card card-featured" data-paint data-carry="0">
+          <div class="card-top"><span class="tag tag-hi">FLAGSHIP</span><span class="card-year">2026</span></div>
+          <h3>Hollap</h3>
+          <p>Commerce infrastructure for Africa's youth economy — trusted storefronts, payments and logistics tooling built for creators and small merchants.</p>
+          <ul class="tech"><li>Next.js 16</li><li>TypeScript</li><li>Tailwind v4</li><li>Framer Motion</li></ul>
+          <a class="card-link" href="https://adeyanju-adeola24.github.io/" target="_blank" rel="noopener">VISIT LIVE ↗</a>
+        </article>
+
+        <article class="card" data-paint data-carry="1">
+          <div class="card-top"><span class="tag">DASHBOARD</span><span class="card-year">2026</span></div>
+          <h3>Stockviz</h3>
+          <p>Market intelligence dashboard for tracking and visualising stock data in one clean, fast interface.</p>
+          <ul class="tech"><li>JavaScript</li><li>Charts</li><li>Web</li></ul>
+          <a class="card-link" href="https://adeyanju-adeola24.github.io/stockviz" target="_blank" rel="noopener">VISIT LIVE ↗</a>
+        </article>
+
+        <article class="card" data-paint data-carry="2">
+          <div class="card-top"><span class="tag">FULL-STACK</span><span class="card-year">2025</span></div>
+          <h3>Nini Gold Electronics</h3>
+          <p>Electronics store with product catalogue, search, cart, checkout and a SQLite-backed REST API powering stock and orders.</p>
+          <ul class="tech"><li>Node.js</li><li>Express</li><li>SQLite</li><li>Vanilla JS</li></ul>
+          <a class="card-link" href="https://adeyanju-adeola24.github.io/ninigold-electronics/" target="_blank" rel="noopener">VISIT LIVE ↗</a>
+        </article>
+
+        <article class="card" data-paint data-carry="3">
+          <div class="card-top"><span class="tag">REAL-TIME</span><span class="card-year">2025</span></div>
+          <h3>AppRTC</h3>
+          <p>Real-time messaging application — fast, reliable conversations with a custom domain (appr.tc) and live presence.</p>
+          <ul class="tech"><li>Realtime</li><li>Web</li><li>Messaging</li></ul>
+          <a class="card-link" href="https://appr.tc/" target="_blank" rel="noopener">VISIT LIVE ↗</a>
+        </article>
+
+        <article class="card" data-paint data-carry="4">
+          <div class="card-top"><span class="tag">P2P</span><span class="card-year">2025</span></div>
+          <h3>Ghost Chat</h3>
+          <p>Peer-to-peer private chat built with Capacitor — conversations stay between the people in them.</p>
+          <ul class="tech"><li>Capacitor</li><li>P2P</li><li>Mobile</li></ul>
+          <a class="card-link" href="https://github.com/Adeyanju-Adeola24/ghost-chat" target="_blank" rel="noopener">SOURCE ↗</a>
+        </article>
+
+        <article class="card" data-paint data-carry="5">
+          <div class="card-top"><span class="tag">DEVOPS</span><span class="card-year">2026</span></div>
+          <h3>OpenClaw Cloud</h3>
+          <p>Always-on OpenClaw gateway — deployed from GitHub Actions, kept reachable through a Cloudflare tunnel with zero manual babysitting.</p>
+          <ul class="tech"><li>Shell</li><li>GitHub Actions</li><li>Cloudflare</li></ul>
+          <a class="card-link" href="https://github.com/Adeyanju-Adeola24/openclaw-cloud" target="_blank" rel="noopener">SOURCE ↗</a>
+        </article>
+
+        <article class="card" data-paint data-carry="6">
+          <div class="card-top"><span class="tag">PRODUCTIVITY</span><span class="card-year">2025</span></div>
+          <h3>Offer Letter Generator</h3>
+          <p>Generate polished, consistent offer letters in seconds instead of wrestling with a blank document.</p>
+          <ul class="tech"><li>Web</li><li>Tooling</li></ul>
+          <a class="card-link" href="https://github.com/Adeyanju-Adeola24/offer-letter-generator" target="_blank" rel="noopener">SOURCE ↗</a>
+        </article>
+
+        <article class="card" data-paint data-carry="7">
+          <div class="card-top"><span class="tag">UTILITIES</span><span class="card-year">2025</span></div>
+          <h3>Dhiblawe Waterflow</h3>
+          <p>Water-flow monitoring and management system for local utilities — tracking, logging and dashboards for daily operations.</p>
+          <ul class="tech"><li>Node.js</li><li>Dashboards</li><li>IoT</li></ul>
+          <a class="card-link" href="https://github.com/Adeyanju-Adeola24/dhiblawe-waterflow" target="_blank" rel="noopener">SOURCE ↗</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== STACK ===== -->
+    <section class="stack" id="stack">
+      <div class="section-head reveal">
+        <p class="eyebrow">THE TOOLBOX</p>
+        <h2>What I work with</h2>
+      </div>
+      <div class="chips" id="chips">
+        <span class="chip" data-paint data-chip="0">TypeScript</span>
+        <span class="chip" data-paint data-chip="1">JavaScript</span>
+        <span class="chip" data-paint data-chip="2">React</span>
+        <span class="chip" data-paint data-chip="3">Next.js</span>
+        <span class="chip" data-paint data-chip="4">Node.js</span>
+        <span class="chip" data-paint data-chip="5">Express</span>
+        <span class="chip" data-paint data-chip="6">SQLite</span>
+        <span class="chip" data-paint data-chip="7">Firebase</span>
+        <span class="chip" data-paint data-chip="8">Tailwind CSS</span>
+        <span class="chip" data-paint data-chip="9">Framer Motion</span>
+        <span class="chip" data-paint data-chip="10">Capacitor</span>
+        <span class="chip" data-paint data-chip="11">Python</span>
+        <span class="chip" data-paint data-chip="12">Shell</span>
+        <span class="chip" data-paint data-chip="13">GitHub Actions</span>
+        <span class="chip" data-paint data-chip="14">Cloudflare</span>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about" id="about">
+      <div class="section-head reveal">
+        <p class="eyebrow">THE SHORT VERSION</p>
+        <h2>About me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-card reveal" data-paint>
+          <h3>What I'm building</h3>
+          <p>Commerce and tooling that make it easier for young Africans to sell, learn and earn — storefronts, dashboards and real-time apps that work on ordinary phones and ordinary connections.</p>
+        </div>
+        <div class="about-card reveal" data-paint>
+          <h3>Currently learning</h3>
+          <p>Next.js App Router and server components, AI agents and agent workflows, and infrastructure automation that ships itself.</p>
+        </div>
+        <div class="about-card reveal" data-paint>
+          <h3>Ask me about</h3>
+          <p>TypeScript, React, Node.js, SQLite, Firebase, Tailwind, GitHub Actions, Cloudflare tunnels, Capacitor apps and shipping early.</p>
+        </div>
+      </div>
+
+      <div class="cyberx reveal" data-paint>
+        <div class="cyberx-badge">CYBERX<br>AI LAB</div>
+        <div>
+          <h3>CYBERX AI LAB</h3>
+          <p>My lab for AI agents, automation and developer tooling. Experiments are built in public, tested on real problems and shared with the community — because the fastest way to learn is to ship in front of people.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact">
+      <div class="section-head reveal">
+        <p class="eyebrow">NEXT UP</p>
+        <h2>Let's build something</h2>
+      </div>
+      <p class="contact-line reveal">Open to collaborations, freelance work and full-stack roles. The fastest way to reach me is GitHub — open an issue or a discussion on any repo and I'll get back to you.</p>
+      <div class="hero-ctas reveal">
+        <a href="https://github.com/Adeyanju-Adeola24" target="_blank" rel="noopener" class="btn btn-primary weld" id="btnContact">FIND ME ON GITHUB</a>
+        <a href="https://github.com/Adeyanju-Adeola24?tab=repositories" target="_blank" rel="noopener" class="btn btn-ghost weld" id="btnRepos">ALL REPOSITORIES</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="foot">
+    <p>© 2026 Adeyanju Adeola</p>
+    <p class="foot-note">No templates. No page builder. Just code — and a very small construction crew.</p>
+  </footer>
+</div>
+
+<!-- ===== finish overlay ===== -->
+<div id="stamp" aria-hidden="true">
+  <div class="stamp-box">
+    <b>SITE COMPLETE</b>
+    <span>Signed off by 8 tiny workers</span>
+  </div>
+</div>
+
+<button id="replayBtn" type="button">↻ &nbsp;REPLAY THE BUILD</button>
+
+<script src="script.js"></script>
+</body>
+</html>
